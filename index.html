@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Shri Prakash Singh, a Full-Stack Developer specializing in scalable backend systems, real-time web applications, and secure REST APIs using React and Node.js.">
+    <meta name="keywords" content="Shri Prakash Singh, Full-Stack Developer, Web Developer Portfolio, ReactJS, NodeJS, MongoDB, ExpressJS, SQL, AWS, JWT Authentication, Software Developer">
+    <meta name="author" content="Shri Prakash Singh">
+    <title>Shri Prakash Singh | Full-Stack Developer Portfolio</title>
+    
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background Glowing Blobs -->
+    <div class="glow-blob blob-1"></div>
+    <div class="glow-blob blob-2"></div>
+    <div class="glow-blob blob-3"></div>
+
+    <!-- Navigation Header -->
+    <header>
+        <div class="container navbar">
+            <a href="#" class="logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="#6366F1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M2 17L12 22L22 17" stroke="#06B6D4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M2 12L12 17L22 12" stroke="#6366F1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Shri Prakash<span>.</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#summary" class="active">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="hamburger" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="container hero-grid">
+            <div class="hero-info fade-in-up">
+                <span class="hero-subtitle">Hi, my name is</span>
+                <h1 class="hero-title">Shri Prakash Singh</h1>
+                <h2 class="section-title" style="font-size: 2.2rem; margin-bottom: 1.5rem; letter-spacing: -0.5px;">
+                    Full-Stack Developer
+                </h2>
+                <p class="hero-desc">
+                    Specializing in building scalable backend architectures, real-time web applications, and secure REST APIs. Proficient in MERN Stack, database performance optimization, and AWS cloud deployment.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        View Projects
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+                <div class="hero-socials">
+                    <a href="https://github.com/shri3301" target="_blank" rel="noopener noreferrer" class="social-link" title="GitHub">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                    </a>
+                    <a href="https://leetcode.com/u/shri21294/" target="_blank" rel="noopener noreferrer" class="social-link" title="LeetCode">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14.5v-9l6 4.5-6 4.5z"/>
+                        </svg>
+                    </a>
+                    <a href="mailto:shri21294@gmail.com" class="social-link" title="Email">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-visual fade-in-up" style="animation-delay: 0.2s;">
+                <div class="tech-card-wrapper">
+                    <div class="tech-card-inner">
+                        <div class="terminal-header">
+                            <span class="dot dot-red"></span>
+                            <span class="dot dot-yellow"></span>
+                            <span class="dot dot-green"></span>
+                        </div>
+                        <div class="terminal-body">
+                            <div class="terminal-line">
+                                <span class="prompt">$</span> cat profile.js
+                            </div>
+                            <div class="terminal-line">
+                                <span class="keyword">const</span> developer = {
+                            </div>
+                            <div class="terminal-line">
+                                &nbsp;&nbsp;name: <span class="string">"Shri Prakash Singh"</span>,
+                            </div>
+                            <div class="terminal-line">
+                                &nbsp;&nbsp;role: <span class="string">"Full-Stack Dev"</span>,
+                            </div>
+                            <div class="terminal-line">
+                                &nbsp;&nbsp;speciality: <span class="string">"Backend Architecture"</span>,
+                            </div>
+                            <div class="terminal-line">
+                                &nbsp;&nbsp;coreStack: [
+                            </div>
+                            <div class="terminal-line">
+                                &nbsp;&nbsp;&nbsp;&nbsp;<span class="string">"React"</span>, <span class="string">"Node.js"</span>, <span class="string">"Express"</span>,
+                            </div>
+                            <div class="terminal-line">
+                                &nbsp;&nbsp;&nbsp;&nbsp;<span class="string">"MongoDB"</span>, <span class="string">"SQL"</span>, <span class="string">"AWS"</span>
+                            </div>
+                            <div class="terminal-line">
+                                &nbsp;&nbsp;],
+                            </div>
+                            <div class="terminal-line">
+                                &nbsp;&nbsp;dsaSolved: <span class="string">"200+ problems"</span>,
+                            </div>
+                            <div class="terminal-line">
+                                &nbsp;&nbsp;leadership: <span class="string">"Kabaddi College Captain"</span>
+                            </div>
+                            <div class="terminal-line">
+                                };
+                            </div>
+                            <div class="terminal-line">
+                                <span class="comment">// Ready to engineer your next scale</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Summary / About Section -->
+    <section class="about id-target" id="summary">
+        <div class="container fade-in-up">
+            <div style="text-align: center;">
+                <span class="section-tag">Overview</span>
+                <h2 class="section-title">About Me</h2>
+            </div>
+            <div class="about-content">
+                <p class="about-text">
+                    I am a Full-Stack Developer specializing in building scalable backend systems, real-time web applications, and secure REST API design. Proficient in engineering high-performance systems with React.js and Node.js, optimizing database query latencies, and deploying production-grade cloud configurations on AWS. Experienced in building secure authentication pipelines using JWT (JSON Web Tokens) and Role-Based Access Control (RBAC).
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section class="skills" id="skills">
+        <div class="container fade-in-up">
+            <span class="section-tag">Expertise</span>
+            <h2 class="section-title">Technical Skills</h2>
+            
+            <div class="skills-grid">
+                <!-- Category 1 -->
+                <div class="skills-category">
+                    <div class="skills-category-title">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2Z"></polygon><path d="M2 17L12 22L22 17"></path><path d="M2 12L12 17L22 12"></path></svg>
+                        Languages
+                    </div>
+                    <div class="skills-list">
+                        <span class="skill-tag">JavaScript (ES6+)</span>
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3</span>
+                        <span class="skill-tag">SQL</span>
+                    </div>
+                </div>
+
+                <!-- Category 2 -->
+                <div class="skills-category">
+                    <div class="skills-category-title">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+                        Frameworks & Libraries
+                    </div>
+                    <div class="skills-list">
+                        <span class="skill-tag">React.js</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Express.js</span>
+                        <span class="skill-tag">Tailwind CSS</span>
+                        <span class="skill-tag">Bootstrap</span>
+                        <span class="skill-tag">React Hooks</span>
+                    </div>
+                </div>
+
+                <!-- Category 3 -->
+                <div class="skills-category">
+                    <div class="skills-category-title">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5V19C3 20.66 7 22 12 22C17 22 21 20.66 21 19V5"></path><path d="M3 12C3 13.66 7 15 12 15C17 15 21 13.66 21 12"></path></svg>
+                        Databases & Backend
+                    </div>
+                    <div class="skills-list">
+                        <span class="skill-tag">REST APIs</span>
+                        <span class="skill-tag">JWT Auth</span>
+                        <span class="skill-tag">MongoDB</span>
+                        <span class="skill-tag">MongoDB Atlas</span>
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">PostgreSQL</span>
+                        <span class="skill-tag">Mongoose ODM</span>
+                    </div>
+                </div>
+
+                <!-- Category 4 -->
+                <span class="skills-category">
+                    <span class="skills-category-title" style="display: flex;">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path></svg>
+                        Cloud & DevOps
+                    </span>
+                    <span class="skills-list" style="display: flex;">
+                        <span class="skill-tag">AWS (EC2, S3, IAM, VPC)</span>
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">GitHub</span>
+                        <span class="skill-tag">Render</span>
+                    </span>
+                </span>
+
+                <!-- Category 5 -->
+                <div class="skills-category" style="grid-column: span 2; width: 100%;">
+                    <div class="skills-category-title">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                        Core CS Concepts
+                    </div>
+                    <div class="skills-list">
+                        <span class="skill-tag">Data Structures & Algorithms (DSA)</span>
+                        <span class="skill-tag">Operating Systems (OS)</span>
+                        <span class="skill-tag">Database Management Systems (DBMS)</span>
+                        <span class="skill-tag">Object-Oriented Programming (OOP)</span>
+                        <span class="skill-tag">Computer Networks</span>
+                        <span class="skill-tag">MVC Architecture</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container fade-in-up">
+            <span class="section-tag">Portfolio</span>
+            <h2 class="section-title">Featured Projects</h2>
+            
+            <div class="project-grid">
+                <!-- Project 1: QuickBite -->
+                <div class="project-card">
+                    <div class="project-preview">
+                        <!-- Custom CSS/SVG Mockup representing QuickBite (E-commerce + Order Admin) -->
+                        <svg class="project-svg" viewBox="0 0 450 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="450" height="240" fill="#0A0E1A"/>
+                            <!-- Background grids -->
+                            <path d="M0 40H450M0 80H450M0 120H450M0 160H450M0 200H450" stroke="#131B2E" stroke-width="1"/>
+                            <path d="M80 0V240M160 0V240M240 0V240M320 0V240M400 0V240" stroke="#131B2E" stroke-width="1"/>
+                            
+                            <!-- E-commerce Portal Window Mockup -->
+                            <rect x="25" y="30" width="180" height="180" rx="8" fill="#111827" stroke="#1F2937" stroke-width="2"/>
+                            <rect x="25" y="30" width="180" height="25" rx="8" fill="#1F2937"/>
+                            <circle cx="40" cy="42.5" r="4" fill="#EF4444"/>
+                            <circle cx="52" cy="42.5" r="4" fill="#F59E0B"/>
+                            <circle cx="64" cy="42.5" r="4" fill="#10B981"/>
+                            <text x="80" y="46" fill="#9CA3AF" font-family="'Fira Code', monospace" font-size="8">Customer Portal</text>
+                            
+                            <!-- Menu Card inside Customer Portal -->
+                            <rect x="40" y="70" width="150" height="85" rx="6" fill="#1F2937" stroke="rgba(99, 102, 241, 0.3)"/>
+                            <circle cx="65" cy="112.5" r="18" fill="url(#quickbiteGrad)"/>
+                            <rect x="95" y="85" width="80" height="8" rx="2" fill="#F3F4F6"/>
+                            <rect x="95" y="100" width="50" height="6" rx="2" fill="#9CA3AF"/>
+                            <text x="95" y="125" fill="#10B981" font-family="'Outfit', sans-serif" font-weight="bold" font-size="12">$14.99</text>
+                            <rect x="145" y="115" width="30" height="15" rx="3" fill="#6366F1"/>
+                            <text x="151" y="126" fill="#FFFFFF" font-family="'Outfit', sans-serif" font-size="8" font-weight="bold">ADD</text>
+                            <text x="40" y="180" fill="#9CA3AF" font-family="'Fira Code', monospace" font-size="7">// Secure Razorpay Checkout Integration</text>
+                            
+                            <!-- Admin Panel Window Mockup -->
+                            <rect x="245" y="50" width="180" height="160" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="2"/>
+                            <rect x="245" y="50" width="180" height="25" rx="8" fill="#1E293B"/>
+                            <text x="300" y="66" fill="#9CA3AF" font-family="'Fira Code', monospace" font-size="8">Admin Dashboard</text>
+                            <!-- Live status chart indicator -->
+                            <rect x="260" y="90" width="150" height="30" rx="4" fill="rgba(255, 255, 255, 0.02)" stroke="#334155"/>
+                            <circle cx="275" cy="105" r="5" fill="#EF4444">
+                                <animate attributeName="opacity" values="0.4;1;0.4" dur="2s" repeatCount="indefinite"/>
+                            </circle>
+                            <text x="290" y="108" fill="#F3F4F6" font-family="'Outfit', sans-serif" font-size="10">Order #3429 - Processing</text>
+                            <!-- Progress Bar -->
+                            <rect x="260" y="135" width="150" height="5" rx="2.5" fill="#1E293B"/>
+                            <rect x="260" y="135" width="90" height="5" rx="2.5" fill="#6366F1"/>
+                            
+                            <text x="260" y="165" fill="#38BDF8" font-family="'Outfit', sans-serif" font-size="10">Delivered count: 184</text>
+                            <text x="260" y="180" fill="#10B981" font-family="'Outfit', sans-serif" font-size="10">Revenue: $2,840.50</text>
+                            
+                            <defs>
+                                <linearGradient id="quickbiteGrad" x1="47" y1="94.5" x2="83" y2="130.5" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#FF5F6D"/>
+                                    <stop offset="1" stop-color="#FFC371"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="project-details">
+                        <div class="project-title">
+                            QuickBite
+                            <span style="font-size: 0.8rem; color: var(--text-muted); font-weight: normal; font-family: var(--font-mono);">Full-Stack</span>
+                        </div>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>Express.js</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                            <span>Razorpay</span>
+                            <span>JWT</span>
+                        </div>
+                        <p class="project-desc">
+                            A highly responsive full-stack e-commerce ordering system with customer and admin roles hosted under a single Express.js deployment.
+                        </p>
+                        <ul class="project-bullets">
+                            <li><strong>Customer Portal:</strong> Real-time cart system, visual menu catalog filtering, and secure checkout via Razorpay API.</li>
+                            <li><strong>Admin Panel:</strong> Image uploads via Multer, real-time live order status management (Food Processing / Out for Delivery / Delivered).</li>
+                            <li><strong>Security:</strong> All APIs secured with JSON Web Token (JWT) authorization; persistent data state models in MongoDB via Mongoose.</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://quickbite-iv9v.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Live Demo</a>
+                            <a href="https://github.com/shri3301" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Quizzoc -->
+                <div class="project-card">
+                    <div class="project-preview">
+                        <!-- Custom CSS/SVG Mockup representing Quizzoc (Quiz App) -->
+                        <svg class="project-svg" viewBox="0 0 450 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="450" height="240" fill="#080C14"/>
+                            <!-- Background Grid -->
+                            <path d="M0 40H450M0 80H450M0 120H450M0 160H450M0 200H450" stroke="#0F1626" stroke-width="1"/>
+                            <path d="M80 0V240M160 0V240M240 0V240M320 0V240M400 0V240" stroke="#0F1626" stroke-width="1"/>
+                            
+                            <!-- Quiz Card Window -->
+                            <rect x="50" y="30" width="350" height="180" rx="10" fill="#0D1527" stroke="rgba(6, 182, 212, 0.3)" stroke-width="2"/>
+                            <rect x="50" y="30" width="350" height="30" rx="10" fill="#15213F"/>
+                            <circle cx="65" cy="45" r="4" fill="#EF4444"/>
+                            <circle cx="77" cy="45" r="4" fill="#F59E0B"/>
+                            <circle cx="89" cy="45" r="4" fill="#10B981"/>
+                            <text x="105" y="49" fill="#06B6D4" font-family="'Fira Code', monospace" font-size="9" font-weight="bold">Quizzoc Portal</text>
+                            
+                            <!-- Quiz Question Card -->
+                            <rect x="70" y="75" width="310" height="40" rx="6" fill="#1B2A4A"/>
+                            <text x="85" y="99" fill="#F3F4F6" font-family="'Outfit', sans-serif" font-size="11">Q. What is the time complexity of Binary Search?</text>
+                            
+                            <!-- Options -->
+                            <rect x="70" y="125" width="145" height="25" rx="4" fill="#15213F" stroke="rgba(255,255,255,0.05)"/>
+                            <circle cx="85" cy="137.5" r="5" fill="none" stroke="#9CA3AF" stroke-width="2"/>
+                            <text x="100" y="141" fill="#9CA3AF" font-family="'Outfit', sans-serif" font-size="10">A. O(N)</text>
+                            
+                            <rect x="235" y="125" width="145" height="25" rx="4" fill="#1E3A3A" stroke="#10B981" stroke-width="1.5"/>
+                            <circle cx="250" cy="137.5" r="5" fill="#10B981"/>
+                            <text x="265" y="141" fill="#10B981" font-family="'Outfit', sans-serif" font-weight="bold" font-size="10">B. O(log N)</text>
+                            
+                            <!-- Real-Time Grading Report Mockup overlay -->
+                            <rect x="260" y="162" width="120" height="35" rx="6" fill="#020617" stroke="#06B6D4" stroke-dasharray="2 2"/>
+                            <text x="270" y="176" fill="#06B6D4" font-family="'Outfit', sans-serif" font-size="9" font-weight="bold">GRADING ENGINE</text>
+                            <text x="270" y="190" fill="#10B981" font-family="'Fira Code', monospace" font-size="9">Score: 8 / 10</text>
+                            
+                            <!-- Session Authentication status indicator -->
+                            <rect x="70" y="165" width="80" height="18" rx="9" fill="rgba(6, 182, 212, 0.1)"/>
+                            <text x="80" y="177" fill="#06B6D4" font-family="'Outfit', sans-serif" font-size="8">JWT Authenticated</text>
+                        </svg>
+                    </div>
+                    <div class="project-details">
+                        <div class="project-title">
+                            Quizzoc
+                            <span style="font-size: 0.8rem; color: var(--text-muted); font-weight: normal; font-family: var(--font-mono);">Full-Stack</span>
+                        </div>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>Express.js</span>
+                            <span>Node.js</span>
+                            <span>localStorage</span>
+                            <span>Axios</span>
+                        </div>
+                        <p class="project-desc">
+                            An interactive assessment platform with secure authorization flows, trivia retrieval APIs, and a real-time server-side grading engine.
+                        </p>
+                        <ul class="project-bullets">
+                            <li><strong>Dynamic Assessments:</strong> Retrieves custom quiz questions from APIs, rendering interactive cards with stateful options.</li>
+                            <li><strong>Grading Engine:</strong> Compares submissions server-side, returning grading breakdowns and color-coded scorecards.</li>
+                            <li><strong>Session Persistency:</strong> Utilizes JWT authorization combined with browser localStorage sessions to survive window refreshes.</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://quizzoc-xnzs.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Live Demo</a>
+                            <a href="https://github.com/shri3301" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="education-section" id="education">
+        <div class="container fade-in-up">
+            <div style="text-align: center;">
+                <span class="section-tag">Journey</span>
+                <h2 class="section-title">Education</h2>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <span class="timeline-date">Sept 2022 – July 2026</span>
+                        <h3 class="timeline-title">B.Tech in Information Technology</h3>
+                        <h4 class="timeline-subtitle">JSS Academy of Technical Education, Noida, UP</h4>
+                        <ul class="timeline-details">
+                            <li>Coursework: Data Structures & Algorithms, Operating Systems, Database Management Systems (DBMS), Object-Oriented Programming (OOP), Computer Networks</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications & Achievements Section -->
+    <section class="certs-achievements" id="achievements">
+        <div class="container fade-in-up">
+            <span class="section-tag">Accomplishments</span>
+            <h2 class="section-title">Certifications & Achievements</h2>
+            
+            <div class="certs-grid">
+                <!-- Certifications -->
+                <div class="certs-column">
+                    <h3 style="font-size: 1.5rem; font-weight: 600; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 0.5rem;">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                        Professional Certifications
+                    </h3>
+                    
+                    <div class="cert-card">
+                        <div class="cert-icon">☁️</div>
+                        <div class="cert-info">
+                            <h3>AWS - Cloud Practitioner Essentials</h3>
+                            <p>Amazon Web Services (EC2, S3, IAM, VPC)</p>
+                        </div>
+                    </div>
+                    
+                    <div class="cert-card">
+                        <div class="cert-icon">💻</div>
+                        <div class="cert-info">
+                            <h3>Full Stack Web Development</h3>
+                            <p>Internshala (React.js, Node.js, MongoDB, REST APIs)</p>
+                        </div>
+                    </div>
+
+                    <div class="cert-card">
+                        <div class="cert-icon">🛡️</div>
+                        <div class="cert-info">
+                            <h3>Responsive Web Design & JS DSA</h3>
+                            <p>FreeCodeCamp (HTML/CSS, JS Algorithms, Frontend Libraries)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Achievements -->
+                <div class="achieve-column">
+                    <h3 style="font-size: 1.5rem; font-weight: 600; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 0.5rem;">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                        Achievements
+                    </h3>
+
+                    <div class="achieve-card">
+                        <div class="achieve-icon">🎯</div>
+                        <div class="achieve-info">
+                            <h3>200+ DSA Problems Solved</h3>
+                            <p>Completed across LeetCode, CodeChef, and GeeksforGeeks, focusing heavily on time and space complexity optimization.</p>
+                        </div>
+                    </div>
+
+                    <div class="achieve-card">
+                        <div class="achieve-icon">🏆</div>
+                        <div class="achieve-info">
+                            <h3>AKTU Zonals 2024 Champion</h3>
+                            <p>Demonstrated leadership and resilience as Captain of the College Kabaddi Team, leading the squad to secure first place in the championship.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container fade-in-up">
+            <span class="section-tag">Get In Touch</span>
+            <h2 class="section-title">Let's Connect</h2>
+            
+            <div class="contact-grid">
+                <!-- Info Column -->
+                <div class="contact-info">
+                    <div>
+                        <p class="contact-intro">
+                            Whether you want to discuss a full-stack opportunity, look at my code, or simply chat about backend architecture or optimization—my inbox is always open.
+                        </p>
+                        <div class="contact-methods">
+                            <!-- Email -->
+                            <div class="contact-method">
+                                <div class="contact-method-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                                </div>
+                                <div class="contact-method-details">
+                                    <h4>Email</h4>
+                                    <a href="mailto:shri21294@gmail.com">shri21294@gmail.com</a>
+                                </div>
+                            </div>
+                            <!-- Phone -->
+                            <div class="contact-method">
+                                <div class="contact-method-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                                </div>
+                                <div class="contact-method-details">
+                                    <h4>Phone</h4>
+                                    <p>+91 79058 98608</p>
+                                </div>
+                            </div>
+                            <!-- Location -->
+                            <div class="contact-method">
+                                <div class="contact-method-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                </div>
+                                <div class="contact-method-details">
+                                    <h4>Location</h4>
+                                    <p>Noida, UP, India</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form Column -->
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="formName">Your Name</label>
+                        <input type="text" id="formName" class="form-control" placeholder="What should I call you?" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="formEmail">Email Address</label>
+                        <input type="email" id="formEmail" class="form-control" placeholder="yourname@domain.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="formMsg">Message</label>
+                        <textarea id="formMsg" class="form-control" placeholder="Let me know how we can collaborate..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="align-self: flex-start; margin-top: 1rem; width: 100%;">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <p class="footer-text">© 2026 Shri Prakash Singh. All rights reserved.</p>
+            <p class="footer-text" style="font-family: var(--font-mono); font-size: 0.8rem;">
+                Crafted with Passion & CSS Glassmorphism
+            </p>
+        </div>
+    </footer>
+
+    <!-- Toast Notification Container -->
+    <div id="toast" class="toast" role="alert">
+        <span class="toast-icon">✓</span>
+        <div id="toastMessage">Your message was sent successfully!</div>
+    </div>
+
+    <!-- JS Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
